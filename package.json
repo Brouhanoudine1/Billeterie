@@ -1,0 +1,26 @@
+{
+  "name": "billeterie",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Brouhanoudine1/Billeterie.git"
+  },
+  "keywords": [],
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Brouhanoudine1/Billeterie/issues"
+  },
+  "homepage": "https://github.com/Brouhanoudine1/Billeterie#readme",
+  "devDependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "nodemon": "^3.1.14",
+    "pg": "^8.23.1",
+    "zod": "^4.6.7"
+  }
+}
