@@ -1,13 +1,10 @@
 import express from 'express';
+import Agentrouter from './routes/agent.route.js';
 
 const app = express();
 
 app.use(express.json());
-app.get('/', (req, res) => {
-    res.status(200).json({
-        message: "Serveur opérationnel"
-    })
-});
+app.use('/api', Agentrouter);
 
 export default app;
 
