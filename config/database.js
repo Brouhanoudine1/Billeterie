@@ -1,5 +1,5 @@
 import dotenv from 'dotenv';
-import pg, { Pool } from 'pg';
+import  { Pool } from 'pg';
 
 dotenv.config();
 const pool = new Pool ({
